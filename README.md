@@ -1,10 +1,17 @@
 # CSS-Only 3D iPhone Mockup
 
 <div align="center">
-  <img src="docs/assets/demo-flow.webp" alt="iPhone Mockup Demo" width="600" />
+  <img src="docs/assets/demo-flow.webp" alt="iPhone Mockup Demo" width="600" style="margin: 6px; border: 1px solid #e5e7eb; border-radius: 14px;" />
+  <img src="public/home/img.png" alt="Mockup Detail" width="600" style="margin: 6px; border: 1px solid #e5e7eb; border-radius: 14px;" />
 </div>
 
 This is a standalone Next.js application showcasing a **CSS-Only 3D iPhone Mockup**. It provides a highly realistic, interactive, and performant 3D phone frame using only CSS transforms.
+
+## From Our Studio
+
+We build Styly, a design playground where you can explore and transform spaces with AI-assisted styling. This mockup is part of our visual experiments, and we thought it was cool enough to share with the community.
+
+- https://beta.styly.io
 
 ## Features
 
